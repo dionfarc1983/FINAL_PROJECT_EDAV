@@ -1,0 +1,20 @@
+LAST_NAME,FIRST_NAME,MIDDLE_INITIAL,EMPLOYEE_NUMBER,OPERATOR_CODE,JOB_TITLE,LINE_DESIGNATION,JOB_LEVEL,FIRST_DAY_SERVICE,BIRTHDATE,GENDER
+Romen,Remigio Diosdado,P,057772,RDPR,Minting Supervisor,Shift Supervisor,JL-05,"August 27, 1990","November 8, 1968",Male
+Arceo,"Jose Dominador, Jr.",R,439379,JDRA,Sr. Minting Machine Operator,Line Leader,JL-04,"May 13, 2013","April 12, 1988",Male
+Mariano,Alvin,U,063854,AUM,Sr. Minting Machine Operator,Line Leader,JL-04,"March 27, 1998","May 18, 1970",Male
+Villegas,Marlon,B,056849,MBV,Sr. Minting Machine Operator,Line Leader,JL-04,"July 27, 1989","October 16, 1968",Male
+Casinto,Dexter Ian,T,440021,DITC,Sr. Minting Machine Operator,Operator,JL-04,"June 16, 2016","January 1, 1980",Male
+Cerujano,Edrolyn ,Z,440020,EZC,Sr. Minting Machine Operator,Operator,JL-04,"June 16, 2016","May 3, 1981",Male
+Combate,Elmer,C,437501,ECC,Sr. Minting Machine Operator,Operator,JL-04,"August 29, 2007","February 16, 1980",Male
+Dimabayao,Demar,M,121822,DMD,Sr. Minting Machine Operator,Operator,JL-04,"September 8, 2000","September 22, 1975",Male
+Escaro,"Zeus Osiris, Jr.",V,438950,ZVE,Sr. Minting Machine Operator,Operator,JL-04,"February 12, 2012","June 30, 1984",Male
+Dadis,Levine,B,440910,LBD,Minting Machine Operator,Data Analyst,JL-03,"November 15, 2018","January 17, 1992",Female
+Dela Cruz,Michael,T,440006,MTDC,Minting Machine Operator,Operator,JL-03,"June 2, 2016","May 15, 1979",Male
+Gonzales,Jan Vincent,M,442216,JMG,Minting Machine Operator,Operator,JL-03,"May 29, 2023","March 26, 1987",Male
+Nebriaga,Marlo,L,443160,MLN,Minting Machine Operator,Operator,JL-03,"January 22, 2025","November 11, 1996",Male
+Abejar,Alvim Anthony,B,184516,ABA,Outsourced Skilled Plant Worker,Operator,OSPW,"January 18, 2022","October 2, 1996",Male
+Baleyos,"Hannibal Jose, Jr.",J,016552,HJB,Outsourced Skilled Plant Worker,Operator,OSPW,"September 4, 2019","December 10, 1991",Male
+Calamba,Mark John,S,190025,MJSC,Outsourced Skilled Plant Worker,Operator,OSPW,"May 10, 2024","January 4, 1998",Male
+Jumalon,Gary Ver,B,133746,GBJ,Outsourced Skilled Plant Worker,Operator,OSPW,"January 19, 2022","May 31, 1989",Male
+Miranda,Alvin,C,438757,ACM,Production Manager,Manager,JL-07,"May 30, 2011","January 4, 1983",Male
+Pacete,Roberto ,G,057308,RGP,Assitant Production Manager,Asst. Manager,JL-06,"January 3, 1990","October 8, 1963",Male
